@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Dharwish Ahamed R</title>
+  <meta name="description" content="Portfolio of Dharwish Ahamed R, Computer Science student and software engineer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow g1"></div><div class="glow g2"></div>
+<header class="nav">
+  <a class="logo" href="index.html">&lt;dharwish /&gt;</a>
+  <nav><a href="index.html">Home</a><a href="projects.html" class=active aria-current=page>Projects</a><a href="skills.html">Skills</a><a href="education.html">Education</a><a href="contact.html">Contact</a></nav>
+</header>
+<main>
+
+<section class="page">
+  <h2 class="title">Projects</h2>
+  <p class="subtitle">Things I've designed and built. Click a project to see it in 3D.</p>
+  <div class="grid2">
+<article class="card project" data-project="shop" tabindex="0" role="button" aria-label="View details: E-Commerce Website"><span class="ico">🛒</span><h3>E-Commerce Website</h3><p>A full online store with product browsing, cart management and order processing. Includes user login and a product catalog that can be managed from the app, with a responsive layout and MySQL storing products, users and orders.</p><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>MySQL</li></ul><span class="more">View details →</span></article><article class="card project" data-project="gesture" tabindex="0" role="button" aria-label="View details: Gesture-Controlled Home Automation"><span class="ico">🖐️</span><h3>Gesture-Controlled Home Automation</h3><p>Control home appliances with hand gestures instead of switches. Python recognises the hand movement and turns it into a command, which a microcontroller uses to switch real appliances in real time.</p><ul class="chips"><li>Python</li><li>Microcontroller</li><li>Hardware</li></ul><span class="more">View details →</span></article><article class="card project" data-project="career" tabindex="0" role="button" aria-label="View details: Career Planner"><span class="ico">🧭</span><h3>Career Planner</h3><p>A Java full-stack application that helps students plan their academic and career paths. MySQL holds user data and the career-path logic, and the front end gives an interactive planning experience.</p><ul class="chips"><li>Java</li><li>MySQL</li><li>Full Stack</li></ul><span class="more">View details →</span></article><article class="card project" data-project="anemia" tabindex="0" role="button" aria-label="View details: Anemia AI"><span class="ico">🩸</span><h3>Anemia AI</h3><p>A machine learning model that predicts anemia from patient data. Categorical inputs are encoded, scaled, reduced with PCA, then classified by a Random Forest.</p><p class="pipeline">Input → Encoding → StandardScaler → PCA → Random Forest → Prediction</p><ul class="chips"><li>Python</li><li>Scikit-learn</li><li>Machine Learning</li></ul><span class="more">View details →</span></article>
+  </div>
+</section>
+
+</main>
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="modal-close" aria-label="Close details" data-close>✕</button>
+    <div class="m-visual"><div class="stage" id="m-stage"></div><p class="caption" id="m-cap"></p></div>
+    <div class="m-info">
+      <span class="m-tag" id="m-tag"></span>
+      <h3 id="m-title"></h3>
+      <p id="m-sum"></p>
+      <h4>Key features</h4><ul id="m-feat"></ul>
+      <h4>How it works</h4><ol id="m-flow"></ol>
+      <ul class="chips" id="m-stack"></ul>
+    </div>
+  </div>
+</div>
+<footer>© 2026 Dharwish Ahamed R · Built with HTML &amp; CSS</footer>
+<script src="script.js" defer></script>
+</body>
+</html>
